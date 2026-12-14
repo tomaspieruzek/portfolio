@@ -50,7 +50,13 @@ export default function Hero() {
           <div className="art-corner top-left"/><div className="art-corner top-right"/><div className="art-corner bottom-left"/><div className="art-corner bottom-right"/>
           <span className="art-label art-label-top">IDENTITY / 01</span><span className="art-label art-label-right">{content.initials} — PROFILE</span>
           <div className="art-orbits"><div className="orbit orbit-a"/><motion.div className="orbit orbit-b" animate={reduced ? undefined : { rotate: 360 }} transition={{ duration: 38, repeat: Infinity, ease: 'linear' }}/><div className="orbit orbit-c"/><div className="orbit-cross horizontal"/><div className="orbit-cross vertical"/></div>
-          <div className="avatar-core"><span>{content.initials}</span><i>.</i></div>
+          <div className="avatar-core">
+            <img
+              src="/image.png"
+              alt={content.name}
+              className="hero-portrait"
+            />
+          </div>
           <span className="art-label art-label-bottom">{content.location.toUpperCase()} // {content.role.toUpperCase()}</span><div className="barcode"/>
         </div>
       </motion.div>
