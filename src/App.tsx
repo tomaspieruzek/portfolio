@@ -1,0 +1,11 @@
+import { MotionConfig, motion, useScroll } from 'framer-motion'
+import Navbar from './components/Navbar'
+import Hero from './components/Hero'
+import About from './components/About'
+import Skills from './components/Skills'
+import Projects from './components/Projects'
+import Contact from './components/Contact'
+import Footer from './components/Footer'
+import Cursor from './components/Cursor'
+import { useTheme } from './hooks/useTheme'
+export default function App(){const {theme,toggleTheme}=useTheme();const {scrollYProgress}=useScroll();return <MotionConfig reducedMotion="user"><a className="skip-link" href="#main">Skip to content</a><motion.div className="scroll-progress" style={{scaleX:scrollYProgress}}/><Navbar theme={theme} toggleTheme={toggleTheme}/><main id="main"><Hero/><About/><Skills/><Projects/><Contact/></main><Footer/><Cursor/></MotionConfig>}
